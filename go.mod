@@ -1,4 +1,4 @@
-module github.com/sprite-utils/send-to-sprite
+module github.com/spritetools/send-to-sprite
 
 go 1.25.1
 

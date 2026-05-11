@@ -21,10 +21,10 @@ archives:
 brews:
   - name: send-to-sprite
     repository:
-      owner: sprite-utils
+      owner: spritetools
       name: homebrew-tap
       token: "{{ .Env.HOMEBREW_TAP_TOKEN }}"
-    homepage: "https://github.com/sprite-utils/send-to-sprite"
+    homepage: "https://github.com/spritetools/send-to-sprite"
     description: "Send clipboard contents (screenshots, text, files) to a Sprite"
     license: "MIT"
     dependencies:
